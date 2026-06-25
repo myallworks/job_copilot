@@ -1,0 +1,194 @@
+personal:
+  full_name: "Mahesh Tripathi"
+  email: "maheshtripathi.dev@gmail.com"
+  phone: "+91-6390169361"
+  location: "Noida, Uttar Pradesh, India"
+  linkedin_url: "https://www.linkedin.com/in/maheshtripathidev"
+  github_url: "https://github.com/devduniya"
+
+summary: |
+  Senior Android Developer with around 4 years of experience building and scaling
+  Android applications using Kotlin and Java across FinTech, Healthcare,
+  Blockchain, E-commerce, Telemedicine, Logistics, and Consumer domains.
+  Experienced in MVVM, Clean Architecture, Hilt, Jetpack components,
+  Firebase, REST APIs, and real-time applications. Delivered 18+ production
+  mobile applications and reusable Android SDKs, including AI-powered
+  modules for Face Recognition, Object Detection, Audio Classification,
+  and Text Classification.
+
+experience:
+  - title: "Senior Mobile Engineer"
+    company: "Maxtron Innovations"
+    duration: "May 2025 – Present"
+    bullets:
+      - "Developed Android and cross-platform mobile applications using Kotlin, Flutter, and React Native"
+      - "Standardized Clean Architecture (MVVM) across multiple projects, reducing maintenance overhead"
+      - "Delivered production applications from requirement gathering to deployment"
+      - "Managed 4 concurrent client projects with 100% on-time delivery"
+
+  - title: "Software Engineer, Mobile"
+    company: "Webkul Software Pvt Ltd"
+    duration: "Sep 2024 – Feb 2025"
+    bullets:
+      - "Built Android applications using Kotlin, MVVM, Hilt, Retrofit, and Jetpack libraries"
+      - "Developed EPUB Reader platform with bookmarking, text highlighting, and TTS support"
+      - "Integrated payment, chat, and location-based services into production applications"
+      - "Maintained zero critical post-release defects"
+
+  - title: "Mobile App Developer"
+    company: "GreenusYS Technology Pvt Ltd"
+    duration: "Jul 2022 – Sep 2024"
+    bullets:
+      - "Built Android applications using Java, Kotlin, Room, Retrofit, Firebase, and Navigation Components"
+      - "Developed fintech, healthcare, logistics, and social networking applications"
+      - "Created reusable Android AI SDK for Face Recognition, Object Detection, Audio and Text Classification"
+      - "Delivered multiple Play Store applications including WaveMoney, CONNECT, LED 360, DocLink, and AstroSage"
+
+skills:
+  languages:
+    - "Kotlin"
+    - "Java"
+
+  android:
+    - "Android SDK"
+    - "Jetpack Compose"
+    - "MVVM Architecture"
+    - "Clean Architecture"
+    - "Navigation Component"
+    - "WorkManager"
+    - "Room Database"
+    - "Coroutines"
+    - "Flow"
+    - "LiveData"
+
+  dependency_injection:
+    - "Hilt"
+    - "Dagger"
+
+  networking:
+    - "Retrofit"
+    - "OkHttp"
+    - "REST APIs"
+    - "Socket.IO"
+
+  firebase:
+    - "Firebase Authentication"
+    - "Firebase Cloud Messaging"
+    - "Firebase Analytics"
+    - "Firebase Crashlytics"
+    - "Firebase Realtime Database"
+
+  databases:
+    - "Room"
+    - "SQLite"
+
+  payments:
+    - "Stripe"
+    - "Razorpay"
+
+  maps_location:
+    - "Google Maps SDK"
+    - "Location Services"
+
+  ai_ml:
+    - "TensorFlow Lite"
+    - "ML Kit"
+    - "CameraX"
+    - "Face Recognition"
+    - "Object Detection"
+    - "Audio Classification"
+    - "Text Classification"
+
+  tools:
+    - "Git"
+    - "Android Studio"
+    - "Postman"
+    - "Jira"
+
+projects:
+  - name: "LED 360"
+    description: "Real-time ride and customer tracking application with Google Maps SDK, Socket.IO, Stripe integration, and live location updates."
+    tech:
+      - "Kotlin"
+      - "Google Maps SDK"
+      - "Socket.IO"
+      - "Stripe"
+
+  - name: "DocLink"
+    description: "Healthcare platform featuring appointment management, prescription tracking, reminders, and personalized care plans."
+    tech:
+      - "Kotlin"
+      - "MVVM"
+      - "Firebase"
+      - "REST APIs"
+
+  - name: "WaveMoney"
+    description: "Multi-chain cryptocurrency wallet supporting Ethereum, BNB, TRON, and Wave networks with secure transaction signing."
+    tech:
+      - "Flutter"
+      - "Blockchain"
+      - "Crypto Wallet"
+
+  - name: "Android AI Integration Module"
+    description: "Reusable Android SDK for on-device Face Recognition, Object Detection, Audio Classification, and Text Classification."
+    tech:
+      - "Kotlin"
+      - "TensorFlow Lite"
+      - "ML Kit"
+      - "CameraX"
+
+preferences:
+  desired_roles:
+    - "Senior Android Developer"
+    - "Android Engineer"
+    - "Mobile Application Developer"
+    - "Kotlin Developer"
+    - "Java Developer"
+    - "Android Software Engineer"
+    - "Lead Android Developer"
+    - "Mobile Engineer"
+
+  desired_salary_min: 900000
+  desired_salary_max: 1400000
+
+  work_mode:
+    - "remote"
+    - "hybrid"
+    - "onsite"
+    - "full-time"
+    - "part-time"
+    - "freelance"
+    - "contract"
+
+  preferred_locations:
+    - "Delhi NCR"
+    - "Noida"
+    - "Gurugram"
+    - "Bengaluru"
+    - "Hyderabad"
+    - "Pune"
+    - "Mumbai"
+    - "Chennai"
+    - "Remote"
+
+form_answers:
+  years_of_experience: "4+"
+  current_ctc: "Confidential"
+  expected_ctc: "18-30 LPA (Negotiable based on role and responsibilities)"
+  notice_period: "Immediate"
+
+job_search_keywords:
+  - "Android Developer"
+  - "Senior Android Developer"
+  - "Android Engineer"
+  - "Kotlin Developer"
+  - "Java Android Developer"
+  - "Mobile Application Developer"
+  - "Mobile Engineer"
+  - "Android Software Engineer"
+  - "Jetpack Compose Developer"
+  - "MVVM Android Developer"
+  - "Lead Android Developer"
+  - "Remote Android Developer"
+  - "Freelance Android Developer"
+  - "Contract Android Developer"

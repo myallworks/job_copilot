@@ -1,0 +1,12 @@
+Here's a cover letter draft for Mahesh Tripathi:
+
+Dear Hiring Manager at D-sys Data Solutions,
+
+I'm excited to apply for the Android Developer position, as it leverages my expertise in building scalable and maintainable Android applications. With over 4 years of experience in developing innovative solutions across diverse domains such as FinTech, Healthcare, Blockchain, E-commerce, Telemedicine, Logistics, and Consumer, I believe my skills align perfectly with your company's requirements.
+
+My notable achievements include delivering 18+ production mobile applications and reusable Android SDKs, including AI-powered modules for Face Recognition, Object Detection, Audio Classification, and Text Classification. One of my proudest accomplishments is standardizing Clean Architecture (MVVM) across multiple projects, which significantly reduced maintenance overhead. I'm confident that these skills will enable me to make a meaningful contribution to your team.
+
+I'm genuinely excited about the opportunity to join D-sys Data Solutions and collaborate on innovative Android applications. Thank you for considering my application. I look forward to discussing my qualifications further.
+
+Sincerely,
+Mahesh Tripathi

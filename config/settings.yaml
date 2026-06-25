@@ -1,0 +1,85 @@
+# ─────────────────────────────────────────────
+#  JobCopilot — settings.yaml
+#  Assistive mode: searches, scores, and pre-fills.
+#  YOU click every Submit / Apply button yourself.
+# ─────────────────────────────────────────────
+
+# ── Local AI (Ollama) ──────────────────────
+ollama:
+  base_url: "http://localhost:11434"
+  model: "llama3"
+  timeout: 120
+  temperature: 0.7
+
+# ── Browser profile ────────────────────────
+# This points Playwright at YOUR real Chrome profile so you
+# stay logged into LinkedIn / Naukri / Indeed automatically.
+# Find your profile path with: chrome://version → "Profile Path"
+browser:
+  # macOS default Chrome profile directory (edit if you use a different profile)
+  user_data_dir_mac: "~/Library/Application Support/Google/Chrome"
+  # Windows default
+  user_data_dir_windows: "%LOCALAPPDATA%/Google/Chrome/User Data"
+  # Linux default (if you ever run this on Linux)
+  user_data_dir_linux: "~/.config/google-chrome"
+  profile_directory: "Profile 7"     # change to "Profile 1" etc. if needed
+  channel: "chrome"                 # use your real installed Chrome, not Chromium
+  headless: false                   # ALWAYS false — you are present and reviewing
+  slow_mo_ms: 120                   # extra ms per action, makes motion visible/natural
+  viewport_width: 1440
+  viewport_height: 900
+
+# ── Job search criteria ────────────────────
+search:
+  keywords:
+    - "Python Developer"
+    - "Backend Engineer"
+  locations:
+    - "Delhi NCR"
+    - "Remote"
+  min_relevance_score: 65     # 0-100, jobs below this are hidden from the review queue
+  max_results_per_platform: 15
+  max_tabs_open_at_once: 1     # how many job review tabs Claude opens before pausing for you
+
+# ── Platforms ───────────────────────────────
+platforms:
+  linkedin:
+    enabled: true
+  indeed:
+    enabled: true
+  naukri:
+    enabled: true
+
+# ── Blocklist ────────────────────────────────
+# Companies in this list are skipped entirely — never shown, never scored.
+blocked_companies:
+  - "Current Employer Inc"
+  - "Example Recruiting Agency"
+
+# ── Pacing ──────────────────────────────────
+# These are NOT anti-detection measures — they exist so the assistant
+# doesn't fire off dozens of page loads/requests back-to-back while
+# you're trying to read and review each job at a normal pace.
+pacing:
+  between_page_actions: [1.0, 2.5]    # seconds, randomised
+  between_jobs_reviewed: [3.0, 6.0]
+  scroll_pause: [0.4, 1.0]
+
+# ── Output ───────────────────────────────────
+output:
+  cover_letters_dir: "output/cover_letters"
+  save_cover_letters: true
+
+# ── Logging ──────────────────────────────────
+logging:
+  db_path: "logs/copilot.db"
+  log_file: "logs/copilot.log"
+  level: "INFO"
+  console: true
+
+# ── Auto Apply ───────────────────────────────
+apply:
+  enable_auto_apply: true
+  auto_submit: true
+  resume_path: "resume/Mahesh_Tripathi_Android_Resume.pdf"
+

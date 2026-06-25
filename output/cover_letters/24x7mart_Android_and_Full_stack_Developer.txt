@@ -1,0 +1,12 @@
+Here's a cover letter draft for Mahesh Tripathi:
+
+Dear Hiring Manager,
+
+I'm excited to apply for the Android and Full stack Developer role at 24x7mart, where I can leverage my expertise in building scalable Android applications to drive business growth. With over 4 years of experience in developing innovative mobile solutions across diverse domains, I'm confident that my skills align with the company's requirements.
+
+As a seasoned developer, I've had the opportunity to work on various projects that showcase my technical expertise. For instance, I successfully developed multiple production Android applications using Kotlin and Java, standardizing Clean Architecture (MVVM) across multiple projects, which significantly reduced maintenance overhead. Additionally, I managed 4 concurrent client projects with 100% on-time delivery, demonstrating my ability to meet tight deadlines while ensuring high-quality work.
+
+I'm impressed by 24x7mart's commitment to innovation and customer satisfaction. As someone who thrives in a fast-paced environment, I appreciate the company's flexible schedule and remote work options. I'm excited about the prospect of joining a team that values collaboration, creativity, and continuous learning. Thank you for considering my application. I look forward to discussing my qualifications further.
+
+Sincerely,
+Mahesh Tripathi

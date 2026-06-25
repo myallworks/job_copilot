@@ -1,0 +1,12 @@
+Dear Hiring Manager,
+
+I am excited to apply for the Application Developer position at Memat Digi Pvt. Ltd., as I believe my skills and experience make me a strong fit for this role. With over 4 years of experience building and scaling Android applications using Kotlin and Java, I am confident in my ability to develop, test, and maintain cross-platform mobile applications using Flutter and React Native.
+
+As a seasoned developer, I have consistently delivered high-quality products that meet client requirements. For example, I developed multiple AI-powered modules for Face Recognition, Object Detection, Audio Classification, and Text Classification, which demonstrated my expertise in integrating modern technologies and AI-powered features into mobile applications. Additionally, I standardized Clean Architecture (MVVM) across multiple projects, reducing maintenance overhead and ensuring seamless scalability.
+
+I am particularly drawn to this role at Memat Digi Pvt. Ltd. because of the opportunity to work on a variety of projects that integrate OpenAI APIs and AI-powered features into mobile applications. My experience with Firebase services, including Authentication, Firestore, Realtime Database, Cloud Functions, and Push Notifications, will enable me to effectively implement and manage these services in this role.
+
+Thank you for considering my application. I would be thrilled to discuss how my skills align with the requirements of this position and contribute to the success of Memat Digi Pvt. Ltd.
+
+Sincerely,
+Mahesh Tripathi

@@ -1,0 +1,6 @@
+{
+  "status": "in_progress",
+  "current_task": "Fix Indeed apply flow: use search panel + viewjob page strategy to find Apply button",
+  "timestamp": "2026-06-19T17:10:00+05:30",
+  "last_fix": "Rewrote attempt_easy_apply to navigate to viewjob?jk= page, then fallback to search results panel click; added job.extra dict for jk and search_url metadata"
+}

@@ -1,0 +1,12 @@
+Here's a draft of the cover letter:
+
+Dear Hiring Manager at Lufick,
+
+I'm excited to apply for the Android Developer position at Lufick, where I can leverage my expertise in building scalable and maintainable Android applications. With 4 years of experience in developing Android apps using Kotlin and Java across various domains, I believe I would be a great fit for this role.
+
+Throughout my career, I've had the opportunity to develop multiple production-ready mobile applications, including AI-powered modules for Face Recognition, Object Detection, Audio Classification, and Text Classification. One notable achievement is standardizing Clean Architecture (MVVM) across multiple projects, which significantly reduced maintenance overhead and improved code readability. Another highlight is delivering 18+ production mobile applications from requirement gathering to deployment.
+
+I'm eager to bring my skills and experience to Lufick and contribute to the development of innovative Android solutions. Thank you for considering my application. I look forward to discussing how my expertise can benefit your team.
+
+Sincerely,
+Mahesh Tripathi

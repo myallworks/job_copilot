@@ -1,0 +1,12 @@
+Here's a cover letter draft for Mahesh Tripathi:
+
+Dear Hiring Manager at Iotfy Solutions,
+
+I'm excited to apply for the Android Developer role at Iotfy Solutions, where my passion for building scalable and user-friendly Android applications can contribute to your company's innovative projects. With over 4 years of experience in developing and delivering successful Android apps across various domains, including FinTech, Healthcare, Blockchain, E-commerce, Telemedicine, Logistics, and Consumer, I'm confident that my skills align well with the requirements of this position.
+
+Some notable achievements from my career include standardizing Clean Architecture (MVVM) across multiple projects, reducing maintenance overhead and ensuring seamless scalability. Additionally, I've successfully delivered 18+ production mobile applications and reusable Android SDKs, including AI-powered modules for Face Recognition, Object Detection, Audio Classification, and Text Classification. These experiences have honed my expertise in using Kotlin, Java, MVVM, Hilt, Jetpack components, Firebase, REST APIs, and real-time applications.
+
+I'm impressed by Iotfy Solutions' innovative approach to IoT and mobile solutions, and I'm excited about the prospect of joining a talented team to build cutting-edge products. I believe my skills and experience make me an excellent fit for this role. Thank you for considering my application. I look forward to discussing my qualifications further.
+
+Sincerely,
+Mahesh Tripathi

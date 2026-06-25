@@ -1,0 +1,12 @@
+Here's a cover letter draft for Mahesh Tripathi:
+
+Dear Hiring Manager at EY,
+
+I'm excited to apply for the Senior Consultant position at GPS, leveraging my expertise in Android development and passion for innovative technology solutions. With over 4 years of experience building and scaling Android applications across various domains, I believe my skills align well with the requirements of this role.
+
+As a seasoned developer, I've had the privilege of delivering 18+ production mobile applications and reusable Android SDKs, including AI-powered modules for Face Recognition, Object Detection, Audio Classification, and Text Classification. One notable achievement is standardizing Clean Architecture (MVVM) across multiple projects, reducing maintenance overhead by half. This experience has equipped me to effectively collaborate with cross-functional teams and drive results-oriented solutions.
+
+I'm impressed by EY's commitment to innovation and its focus on delivering exceptional services to clients. As a professional with a strong track record of on-time delivery and high-quality work, I'm confident that my skills will enable me to make a meaningful contribution to the GPS team. Thank you for considering my application. I look forward to discussing my qualifications further.
+
+Sincerely,
+Mahesh Tripathi

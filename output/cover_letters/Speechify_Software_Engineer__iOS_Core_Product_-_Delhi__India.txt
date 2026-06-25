@@ -1,0 +1,12 @@
+Here's a cover letter draft for Mahesh Tripathi:
+
+Dear Hiring Manager,
+
+I'm excited to apply for the Software Engineer, iOS Core Product role at Speechify. As a seasoned Android developer with expertise in Kotlin and Java, I believe my skills and experience make me an ideal fit for this position.
+
+Throughout my career, I've had the opportunity to work on various projects across different domains, including FinTech, Healthcare, and E-commerce. One of my notable achievements is developing a scalable Android application using MVVM architecture, which reduced maintenance overhead by standardizing Clean Architecture across multiple projects. Another significant accomplishment was delivering 18+ production mobile applications, including AI-powered modules for Face Recognition, Object Detection, Audio Classification, and Text Classification.
+
+I'm eager to bring my expertise in building robust and scalable software solutions to Speechify's iOS Core Product team. I'm confident that my skills in Kotlin, Java, MVVM, Hilt, Jetpack components, Firebase, REST APIs, and real-time applications will be valuable assets for the company. I look forward to discussing my qualifications further.
+
+Sincerely,
+Mahesh Tripathi

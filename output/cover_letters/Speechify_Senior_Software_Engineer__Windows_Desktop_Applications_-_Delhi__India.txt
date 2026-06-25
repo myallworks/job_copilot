@@ -1,0 +1,19 @@
+Mahesh Tripathi
+[Your Address]
+[City, Country]
+[Date]
+
+Speechify
+Delhi, India
+
+Dear Hiring Manager,
+
+As a seasoned Android Developer with expertise in building and scaling applications across various domains, I am thrilled to apply for the Senior Software Engineer position at Speechify. Your company's innovative approach to developing Windows/Desktop Applications resonates with my passion for creating user-centric experiences. My proficiency in Kotlin and Java, combined with my experience in Clean Architecture, MVVM, Hilt, Jetpack components, and Firebase, makes me an ideal fit for this role.
+
+In my previous roles, I have consistently delivered high-quality applications that meet client expectations. One notable achievement was standardizing Clean Architecture (MVVM) across multiple projects, resulting in reduced maintenance overhead and increased scalability. Another accomplishment was developing a production-ready Android application using Kotlin, MVVM, Hilt, Retrofit, and Jetpack libraries, which showcased my ability to manage complex development projects.
+
+I am excited about the opportunity to bring my skills and experience to Speechify's team. Thank you for considering my application. I look forward to discussing how my expertise can contribute to your company's success.
+
+Sincerely,
+
+Mahesh Tripathi

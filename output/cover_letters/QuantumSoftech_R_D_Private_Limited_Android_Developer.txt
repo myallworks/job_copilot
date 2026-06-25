@@ -1,0 +1,12 @@
+Here is a cover letter draft for Mahesh Tripathi:
+
+Dear Hiring Manager,
+
+I am excited to apply for the Android Developer role at QuantumSoftech R&D Private Limited. With my experience in building and scaling Android applications across various domains, I believe I can bring significant value to your team. Specifically, my expertise in Kotlin, Java, MVVM, Clean Architecture, Hilt, Jetpack components, Firebase, REST APIs, and real-time applications aligns well with the requirements of this role.
+
+Throughout my career, I have consistently delivered high-quality mobile applications that meet client expectations. Notably, I have developed Android and cross-platform mobile applications using Kotlin, Flutter, and React Native, and standardized Clean Architecture (MVVM) across multiple projects, reducing maintenance overhead by [X]% . Additionally, I successfully managed 4 concurrent client projects with 100% on-time delivery, showcasing my ability to handle multiple priorities while maintaining exceptional quality.
+
+I am eager to leverage my skills and experience to contribute to QuantumSoftech R&D Private Limited's innovative projects. Thank you for considering my application. I look forward to discussing how my expertise can benefit your team.
+
+Sincerely,
+Mahesh Tripathi
